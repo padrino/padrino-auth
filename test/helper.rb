@@ -1,6 +1,7 @@
 ENV['RACK_ENV'] = 'test'
 
 require 'minitest/autorun'
+require 'ostruct'
 require 'rack/test'
 require 'rack'
 require 'padrino-core'

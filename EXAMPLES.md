@@ -1,6 +1,8 @@
 ### Authentication and authorization example
 
-```
+```ruby
+require 'ostruct'
+
 # sketchup some database model
 module Character
   extend self
@@ -68,6 +70,8 @@ http://localhost:9292/restricted now gets 'secret' content
 ### Authorization-only example
 
 ```ruby
+require 'ostruct'
+
 # sketchup some database model
 module Character
   extend self
@@ -171,6 +175,8 @@ http://localhost:9292/stop_partying
 ### Authentication-only example
 
 ```ruby
+require 'ostruct'
+
 # sketchup some database model
 module Character
   extend self
