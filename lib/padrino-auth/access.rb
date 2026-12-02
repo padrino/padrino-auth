@@ -22,6 +22,7 @@ module Padrino
   #   end
   #
   #   # example visitor model
+  #   require 'ostruct'
   #   module Visitor
   #     extend self
   #     def guest_account
