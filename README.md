@@ -1,5 +1,10 @@
 ## Authorization and authentication modules for Padrino framework
 
+> **Starting a new app?** Padrino 0.19 and later has roles, access rules and sign-in helpers built in: `register Padrino::Auth` (in
+> the `padrino-admin` gem). See
+> [Authentication Without the Admin](https://padrinorb.com/guides/features/authentication-without-the-admin/). This gem, with
+> its `Padrino::Login` form and `Padrino::Access` rules, stays available for the apps that use it.
+
 ### Overview
 
 This padrino-auth provides the means to authenticate and authorize users.
